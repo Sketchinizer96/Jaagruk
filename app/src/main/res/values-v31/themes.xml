@@ -1,0 +1,6 @@
+<resources>
+    <style name="App.Splash" parent="App">
+        <item name="android:windowSplashScreenBackground">@color/bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_logo_fg</item>
+    </style>
+</resources>
